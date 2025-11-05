@@ -1,0 +1,24 @@
+<h2>Daftar Barang</h2>
+<a href="{{ url_for('tambah') }}">Tambah Barang</a>
+<table border="1" cellpadding="5">
+  <tr>
+    <th>ID</th>
+    <th>Nama</th>
+    <th>Harga</th>
+    <th>Stok</th>
+    <th>Aksi</th>
+  </tr>
+  {% for b in barangs %}
+  <tr>
+    <td>{{ b.id }}</td>
+    <td>{{ b.nama }}</td>
+    <td>{{ b.harga }}</td>
+    <td>{{ b.stok }}</td>
+    <td>
+      <a href="{{ url_for('detail', id=b.id) }}">Detail</a> |
+      <a href="{{ url_for('edit', id=b.id) }}">Edit</a> |
+      <a href="{{ url_for('hapus', id=b.id) }}">Hapus</a>
+    </td>
+  </tr>
+  {% endfor %}
+</table>

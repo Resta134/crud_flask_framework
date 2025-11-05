@@ -1,0 +1,8 @@
+<h2>Edit Barang</h2>
+<form method="POST">
+  Nama: <input type="text" name="nama" value="{{ barang.nama }}"><br>
+  Harga: <input type="number" name="harga" value="{{ barang.harga }}" step="0.01"><br>
+  Stok: <input type="number" name="stok" value="{{ barang.stok }}"><br>
+  <button type="submit">Simpan</button>
+</form>
+<a href="{{ url_for('index') }}">Kembali</a>
